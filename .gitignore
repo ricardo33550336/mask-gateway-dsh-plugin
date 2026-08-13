@@ -1,0 +1,11 @@
+# runtime-generated rules store (plugin 运行时会生成)
+mask-gateway-rules.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# editors
+.idea/
+.vscode/
+*.swp

@@ -1,0 +1,25 @@
+{
+  "name": "mask-gateway-dsh-plugin",
+  "version": "0.1.0",
+  "private": true,
+  "description": "mask-gateway（脱敏转发网关）的 DeepSeek Harness 插件版：模型请求进入前对敏感内容脱敏/拦截，带规则管理设置页与 JSON 导入导出",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/<your-name>/mask-gateway-dsh-plugin.git"
+  },
+  "type": "module",
+  "scripts": {
+    "verify": "node docs/verify-dsh-plugin.js"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh",
+    "cordis",
+    "plugin",
+    "prompt-protection",
+    "mask",
+    "redact",
+    "mask-gateway"
+  ]
+}
