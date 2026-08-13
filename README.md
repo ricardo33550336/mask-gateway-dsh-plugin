@@ -2,7 +2,8 @@
 
 **mask-gateway（脱敏转发网关）的 DeepSeek Harness 插件版**
 
-把 [mask-gateway](https://github.com/looplj/axonhub) 移植来的提示保护（Prompt Protection）功能做成
+把本仓库作者的 **mask-gateway**（Go 版脱敏转发网关，设计灵感来自
+[AxonHub 的 Prompt Protection](https://github.com/looplj/axonhub)）移植来的提示保护功能做成
 DeepSeek Harness（DSH）的 Cordis 动态插件：在模型请求**进入会话之前**对敏感内容脱敏（mask）或拦截（reject），
 并提供设置页管理规则，规则持久化到工作区 `mask-gateway-rules.json`。
 
@@ -93,8 +94,8 @@ docs/             verify-dsh-plugin.js（回归脚本）
 | `/api/rules` REST | `harness.handle` RPC（`mgw.*`） |
 | `static/` 管理界面 | `src/client.js` 设置页 |
 
-原 Go 实现见 [mask-gateway 仓库](https://github.com/looplj/axonhub)（借鉴自
-[AxonHub 的 Prompt Protection](https://github.com/looplj/axonhub)）。
+原 Go 实现为仓库作者的 **mask-gateway**（目前尚未发布到 GitHub），其提示保护（Prompt Protection）
+设计借鉴自 [AxonHub](https://github.com/looplj/axonhub)。
 
 ## License
 
